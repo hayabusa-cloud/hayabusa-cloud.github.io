@@ -1,0 +1,18 @@
+title: Robin He's Blogs
+description: Technical blogs by Robin He
+url: "https://hayabusa-cloud.github.io"
+baseurl: ""
+author:
+  name: Robin He
+  url: "https://hayabusa-cloud.github.io"
+timezone: Asia/Tokyo
+lang: en-US
+permalink: /:year/:month/:day/:title/
+markdown: kramdown
+kramdown:
+  input: GFM
+  syntax_highlighter: rouge
+exclude:
+  - AGENTS.md
+  - vendor/
+  - .bundle/
